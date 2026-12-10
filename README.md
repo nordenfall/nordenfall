@@ -3,7 +3,7 @@
 GMT+3
 [LinkedIn](https://www.linkedin.com/in/ai-first-python-norden) · [Email](mailto:kirill.nordenrpc@gmail.com) · [Telegram](https://t.me/mikharp)
 
-I build and operate Python services with FastAPI, PostgreSQL and SQLAlchemy. My work spans internal platforms for service engineers and a consumer platform for processing sports video.
+I’m a Python backend engineer with nearly five years of experience building and operating backend services. I take services from business requirements through API and database design to deployment and monitoring. On a sports video platform, I designed the backend and moved video processing into background jobs, enabling an operator to handle 10–15 more orders per day. In my current role, I build internal platforms, improve the reliability of Kafka consumers, and integrate LLM agents with corporate APIs.
 
 ## Experience
 
@@ -20,7 +20,7 @@ I build internal services for service engineers, automate business processes and
 - Set up monitoring and distributed tracing for five backend services with Prometheus, Grafana and OpenTelemetry, reducing incident detection time from 1 hour to 10 minutes.
 - Introduced multi-stage Docker builds and isolated build dependencies, cutting rebuild time in CI/CD from 15 minutes to 5 minutes.
 
-**Stack** · Python, FastAPI, PostgreSQL, Apache Kafka, Redis, Kubernetes
+**Stack** · Python, FastAPI, PostgreSQL, SQLAlchemy, Apache Kafka, Redis, Docker, Kubernetes, CI/CD, Prometheus, Grafana, OpenTelemetry
 
 ### A2CYBER · Python Developer
 January 2022 – May 2024
@@ -34,7 +34,7 @@ I designed the backend and data model for a sports video processing platform in 
 - Combined nine services into a reproducible Docker Compose and Nginx test environment, reducing setup time from 3 hours to 1 hour.
 - Built a REST API with FastAPI and Pydantic. Created a Postman collection of 700+ scenarios covering 120 endpoints, cutting pre-release regression testing from 1 hour to 15 minutes.
 
-**Stack** · Python, FastAPI, PostgreSQL, SQLAlchemy, Celery, RabbitMQ
+**Stack** · Python, FastAPI, Pydantic, PostgreSQL, SQLAlchemy, Celery, RabbitMQ, Docker Compose, Nginx, Postman
 
 ## Education and languages
 
