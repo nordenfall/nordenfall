@@ -1,7 +1,7 @@
 # Kirill Filimonenkov · Python Backend Engineer
 
-Moscow (UTC+3) · Open to remote roles  
-[LinkedIn](https://www.linkedin.com/in/ai-first-python-norden) · [Email](mailto:4kiraeggz@gmail.com) · [Telegram](https://t.me/mikharp)
+GMT+3 · +7(747)986 77 90  
+[LinkedIn](https://www.linkedin.com/in/ai-first-python-norden) · [Email](mailto:kirill.nordenrpc@gmail.com) · [Telegram](https://t.me/mikharp)
 
 I build and operate Python services with FastAPI, PostgreSQL and SQLAlchemy. My work spans internal platforms for service engineers and a consumer platform for processing sports video.
 
